@@ -1,6 +1,6 @@
 # aoc-2025-1
 
-The bash implimentation of thr template.
+The bash implimentation of the template.
 
 > [!Caution]
 > Bash version used: 

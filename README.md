@@ -1,16 +1,9 @@
 # aoc-2025-1
 
-This is a template you can use to solve [Advent of Code | Day 1, 2025](https://adventofcode.com/2025/day/1).
+The bash implimentation of thr template.
 
-> [!NOTE]
-> For programming language showcases only impli part 1. As part 2 would need a whole other algo.
-
-## More...
-
-This repo only publishes the source code of the solved puzzle.
-The puzzle input is excluded via `.gitignore`.
-
-Please visit [Advent of Code | Day 1, 2025](https://adventofcode.com/2025/day/1) to get your own input.
+> [!Caution]
+> Bash version used: 
 
 ## License
 
